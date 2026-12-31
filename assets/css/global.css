@@ -92,7 +92,6 @@ img {
     cursor: pointer;
 }
 
-
 .button {
     display: inline-block;
     background: #4B2028;
@@ -256,3 +255,4 @@ img {
     justify-content: space-between;
     align-items: center;
 }
+
