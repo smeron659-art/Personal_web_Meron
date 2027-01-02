@@ -1,6 +1,6 @@
 <?php
 
-require_once __DIR__ . '/connection.php';
+include 'connection.php';
 
 $pdo->exec(
     "CREATE DATABASE IF NOT EXISTS `personal`"

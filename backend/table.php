@@ -1,7 +1,7 @@
 <?php
 
-$pdo = require __DIR__ . '/database.php';
-$pdo->exec("USE `personal`");
+include 'connection.php';
+$pdo->exec("USE personal");
 
 $sql = "CREATE TABLE IF NOT EXISTS contact_messages (
     id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
