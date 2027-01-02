@@ -1,7 +1,9 @@
 
 <?php
 
-require_once "connection.php";
+$pdo = require_once "connection.php";
+
+$pdo->exec("USE personal");
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
